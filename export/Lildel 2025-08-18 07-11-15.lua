@@ -1,0 +1,17 @@
+sets.exported={
+    main="Dolichenus",
+    sub="Agwu's Axe",
+    ammo="Hesperiidae",
+    head="Malignance Chapeau",
+    body="Tali'ah Manteel +2",
+    hands="Malignance Gloves",
+    legs="Meg. Chausses +2",
+    feet="Malignance Boots",
+    neck={ name="Bst. Collar +2", augments={'Path: A',}},
+    waist="Kentarch Belt +1",
+    left_ear="Mache Earring +1",
+    right_ear="Telos Earring",
+    left_ring="Ilabrat Ring",
+    right_ring="Regal Ring",
+    back={ name="Artio's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+6','"Store TP"+10',}},
+}

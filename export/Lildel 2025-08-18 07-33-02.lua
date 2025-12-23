@@ -1,0 +1,17 @@
+sets.exported={
+    main="Dolichenus",
+    sub="Agwu's Axe",
+    ammo="Coiste Bodhar",
+    head={ name="Blistering Sallet +1", augments={'Path: A',}},
+    body={ name="Gleti's Cuirass", augments={'Path: A',}},
+    hands={ name="Nyame Gauntlets", augments={'Path: B',}},
+    legs="Meg. Chausses +2",
+    feet={ name="Valorous Greaves", augments={'Accuracy+24','"Dbl.Atk."+4','MND+10',}},
+    neck="Shulmanu Collar",
+    waist={ name="Sailfi Belt +1", augments={'Path: A',}},
+    left_ear="Sroda Earring",
+    right_ear="Sherida Earring",
+    left_ring="Petrov Ring",
+    right_ring="Regal Ring",
+    back={ name="Artio's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+5','"Dbl.Atk."+10',}},
+}

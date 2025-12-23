@@ -1,0 +1,17 @@
+sets.exported={
+    main="Dolichenus",
+    sub="Agwu's Axe",
+    ammo="Aurgelmir Orb +1",
+    head={ name="Ankusa Helm +3", augments={'Enhances "Killer Instinct" effect',}},
+    body={ name="Valorous Mail", augments={'Pet: Accuracy+20 Pet: Rng. Acc.+20','Weapon skill damage +4%','Accuracy+14 Attack+14',}},
+    hands={ name="Nyame Gauntlets", augments={'Path: B',}},
+    legs={ name="Nyame Flanchard", augments={'Path: B',}},
+    feet={ name="Argosy Sollerets +1", augments={'STR+12','DEX+12','Attack+20',}},
+    neck={ name="Bst. Collar +2", augments={'Path: A',}},
+    waist={ name="Sailfi Belt +1", augments={'Path: A',}},
+    left_ear="Thrud Earring",
+    right_ear="Sherida Earring",
+    left_ring="Epaminondas's Ring",
+    right_ring={ name="Beithir Ring", augments={'Path: A',}},
+    back={ name="Artio's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+5','"Dbl.Atk."+10',}},
+}

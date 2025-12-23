@@ -1,0 +1,17 @@
+sets.exported={
+    main="Naegling",
+    sub={ name="Demers. Degen +1", augments={'Path: A',}},
+    ammo="Yetshila",
+    head={ name="Blistering Sallet +1", augments={'Path: A',}},
+    body="Nyame Mail",
+    hands={ name="Nyame Gauntlets", augments={'Path: B',}},
+    legs={ name="Zoar Subligar +1", augments={'Path: A',}},
+    feet="Aya. Gambieras +2",
+    neck="Lissome Necklace",
+    waist="Windbuffet Belt +1",
+    left_ear="Sherida Earring",
+    right_ear="Brutal Earring",
+    left_ring="Ilabrat Ring",
+    right_ring="Begrudging Ring",
+    back={ name="Sucellos's Cape", augments={'STR+20','Accuracy+20 Attack+20','Weapon skill damage +10%',}},
+}

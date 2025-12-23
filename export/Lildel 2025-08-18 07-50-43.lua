@@ -1,0 +1,17 @@
+sets.exported={
+    main="Dolichenus",
+    sub="Agwu's Axe",
+    ammo="Pemphredo Tathlum",
+    head={ name="Ankusa Helm +3", augments={'Enhances "Killer Instinct" effect',}},
+    body="Nyame Mail",
+    hands={ name="Nyame Gauntlets", augments={'Path: B',}},
+    legs={ name="Nyame Flanchard", augments={'Path: B',}},
+    feet={ name="Argosy Sollerets +1", augments={'STR+12','DEX+12','Attack+20',}},
+    neck="Sanctity Necklace",
+    waist="Orpheus's Sash",
+    left_ear="Thrud Earring",
+    right_ear="Friomisi Earring",
+    left_ring="Epaminondas's Ring",
+    right_ring={ name="Beithir Ring", augments={'Path: A',}},
+    back={ name="Artio's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+5','"Dbl.Atk."+10',}},
+}

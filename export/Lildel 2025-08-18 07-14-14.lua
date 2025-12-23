@@ -1,0 +1,17 @@
+sets.exported={
+    main="Dolichenus",
+    sub="Agwu's Axe",
+    ammo="Aurgelmir Orb +1",
+    head={ name="Blistering Sallet +1", augments={'Path: A',}},
+    body="Tali'ah Manteel +2",
+    hands="Malignance Gloves",
+    legs="Meg. Chausses +2",
+    feet="Gleti's Boots",
+    neck={ name="Bst. Collar +2", augments={'Path: A',}},
+    waist="Reiki Yotai",
+    left_ear="Sroda Earring",
+    right_ear="Sherida Earring",
+    left_ring="Ilabrat Ring",
+    right_ring="Regal Ring",
+    back={ name="Artio's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+6','"Store TP"+10',}},
+}

@@ -1,0 +1,17 @@
+sets.exported={
+    main="Dolichenus",
+    sub="Agwu's Axe",
+    ammo="Aurgelmir Orb +1",
+    head={ name="Ankusa Helm +3", augments={'Enhances "Killer Instinct" effect',}},
+    body={ name="Gleti's Cuirass", augments={'Path: A',}},
+    hands="Totemic Gloves +3",
+    legs={ name="Nyame Flanchard", augments={'Path: B',}},
+    feet={ name="Argosy Sollerets +1", augments={'STR+12','DEX+12','Attack+20',}},
+    neck="Shulmanu Collar",
+    waist={ name="Sailfi Belt +1", augments={'Path: A',}},
+    left_ear="Sroda Earring",
+    right_ear="Sherida Earring",
+    left_ring="Epaminondas's Ring",
+    right_ring="Sroda Ring",
+    back={ name="Artio's Mantle", augments={'STR+20','Accuracy+20 Attack+20','STR+5','"Dbl.Atk."+10',}},
+}
